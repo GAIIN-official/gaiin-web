@@ -1,26 +1,6 @@
 {
-  "fetched_at": "2026-12-09T06:02:08.885Z",
+  "fetched_at": "2026-12-11T11:04:52.166Z",
   "events": [
-    {
-      "city": "Hong Kong",
-      "hub": "APAC",
-      "name": "AI × Ethereum: New Opportunities, Security & Post-Quantum Cryptography 新机遇、安全与后量子密码学",
-      "url": "https://luma.com/ethereum-aihk",
-      "start": "2026-12-10T06:30:00.000Z",
-      "end": "2026-12-10T09:30:00.000Z",
-      "timezone": "Asia/Hong_Kong",
-      "venue": "Hong Kong Island, Hong Kong",
-      "place": "Central",
-      "cover_url": "https://images.lumacdn.com/uploads/1v/e0c9029a-8f84-4633-996c-6e9debdf2132.png",
-      "calendar": "Ethereum Applications Guild(EAG)",
-      "hosts": [
-        "Ethereum Applications Guild",
-        "HashKey On-Chain"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
     {
       "city": "Hong Kong",
       "hub": "APAC",
@@ -35,107 +15,6 @@
       "calendar": "Personal",
       "hosts": [
         "OMP Shek"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "Singapore",
-      "hub": "APAC",
-      "name": "{Whitepaper} Quantum Threats to Cryptography - Hardware Reality vs. Classical Catch-up",
-      "url": "https://luma.com/wprc-sg-261209-quantum-threats-to-cryptography-har",
-      "start": "2026-12-09T10:00:00.000Z",
-      "end": "2026-12-09T12:00:00.000Z",
-      "timezone": "Asia/Singapore",
-      "venue": "Singapore",
-      "place": "Downtown Core",
-      "cover_url": "https://images.lumacdn.com/uploads/sw/f818f25e-c67a-498a-b223-b21db88ef3f6.png",
-      "calendar": "Whitepaper Reading Club",
-      "hosts": [
-        "Martina Lee"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "Singapore",
-      "hub": "APAC",
-      "name": "Founder Wrapped 2026: an evening for founders",
-      "url": "https://luma.com/dkhu5nin",
-      "start": "2026-12-10T08:00:00.000Z",
-      "end": "2026-12-10T11:00:00.000Z",
-      "timezone": "Asia/Singapore",
-      "venue": "Singapore",
-      "place": "Downtown Core",
-      "cover_url": "https://images.lumacdn.com/uploads/1f/3932e22d-752f-420e-9fd9-508f31c621f9.png",
-      "calendar": "Personal",
-      "hosts": [
-        "Meenakshii Singh",
-        "Vittorio"
-      ],
-      "is_free": true,
-      "is_sold_out": true,
-      "require_approval": true
-    },
-    {
-      "city": "Singapore",
-      "hub": "APAC",
-      "name": "Tokenomics for Founders: Make Every Token Count",
-      "url": "https://luma.com/eh4szyjj",
-      "start": "2026-12-10T08:30:00.000Z",
-      "end": "2026-12-10T10:30:00.000Z",
-      "timezone": "Asia/Singapore",
-      "venue": "Singapore",
-      "place": "Queenstown",
-      "cover_url": "https://images.lumacdn.com/uploads/lk/03262511-7e76-4b1e-b140-8e4bc17de65e.png",
-      "calendar": "B71 Singapore",
-      "hosts": [
-        "B71 Singapore",
-        "Shiva",
-        "Microsoft for Startups"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "Singapore",
-      "hub": "APAC",
-      "name": "Supabase Builder Day × Codex Community: Singapore",
-      "url": "https://luma.com/supabase-builder-day-singapore",
-      "start": "2026-12-10T10:00:00.000Z",
-      "end": "2026-12-10T13:30:00.000Z",
-      "timezone": "Asia/Singapore",
-      "venue": "Singapore",
-      "place": "Queenstown",
-      "cover_url": "https://images.lumacdn.com/api-uploads/47/34319a9a-a623-4462-bd0f-4d1c8ad74372.png",
-      "calendar": "Supabase Community Events",
-      "hosts": [
-        "Pamela Chia",
-        "Alexis Low",
-        "Lorong AI"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": false
-    },
-    {
-      "city": "Singapore",
-      "hub": "APAC",
-      "name": "Fireside Chat with Maximillian Diez, Founder & CEO of Twenty Five Ventures",
-      "url": "https://luma.com/9dre1g8j",
-      "start": "2026-12-11T09:00:00.000Z",
-      "end": "2026-12-11T11:00:00.000Z",
-      "timezone": "Asia/Singapore",
-      "venue": "Singapore",
-      "place": "Queenstown",
-      "cover_url": "https://images.lumacdn.com/uploads/av/4d5ab173-e3d9-4f93-8172-b062d853a72a.png",
-      "calendar": "B71 Singapore",
-      "hosts": [
-        "B71 Singapore",
-        "Tiago Alves"
       ],
       "is_free": true,
       "is_sold_out": false,
@@ -159,8 +38,29 @@
         "Natasha Lee"
       ],
       "is_free": false,
-      "is_sold_out": true,
+      "is_sold_out": false,
       "require_approval": true
+    },
+    {
+      "city": "Singapore",
+      "hub": "APAC",
+      "name": "Don't Drown! Working at the Speed of Agents",
+      "url": "https://luma.com/133pmkt4",
+      "start": "2026-12-15T10:30:00.000Z",
+      "end": "2026-12-15T13:00:00.000Z",
+      "timezone": "Asia/Singapore",
+      "venue": "Singapore",
+      "place": "Chinatown",
+      "cover_url": "https://images.lumacdn.com/api-uploads/6z/f5f6a17d-286f-45f8-89e7-2ce18b8bd23f.png",
+      "calendar": "Personal",
+      "hosts": [
+        "Sina",
+        "Michael Makarov",
+        "James Briggs"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": false
     },
     {
       "city": "Singapore",
@@ -229,73 +129,6 @@
       "is_free": true,
       "is_sold_out": false,
       "require_approval": true
-    },
-    {
-      "city": "Tokyo",
-      "hub": "APAC",
-      "name": "Tokyo builder&founder showcase @ KERNEL HONGO",
-      "url": "https://luma.com/k0n9pqsn",
-      "start": "2026-12-09T04:00:00.000Z",
-      "end": "2026-12-09T07:00:00.000Z",
-      "timezone": "Asia/Tokyo",
-      "venue": "Bunkyo City, Japan",
-      "place": "1",
-      "cover_url": "https://images.lumacdn.com/uploads/uh/70691cfd-7ccc-43d9-95cb-724d32018ed9.png",
-      "calendar": "Personal",
-      "hosts": [
-        "Shinsuke Kaneko",
-        "Jamie Ogundiran",
-        "Yasuhiro Tamaoka",
-        "KERNEL by DEEPCORE"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "Tokyo",
-      "hub": "APAC",
-      "name": "AIフィルムコンテストの勝ち方 - AI Video Meetup in Tokyo",
-      "url": "https://luma.com/ds68i8ku",
-      "start": "2026-12-09T10:00:00.000Z",
-      "end": "2026-12-09T13:00:00.000Z",
-      "timezone": "Asia/Tokyo",
-      "venue": "Shibuya, Japan",
-      "place": "26",
-      "cover_url": "https://images.lumacdn.com/uploads/g4/a65c1566-85d4-4c80-9076-1485fd192ec6.png",
-      "calendar": "AIMovieStudio (Creative Community to learn AI, Film, Arts)",
-      "hosts": [
-        "Hero Kominato",
-        "Douglas Montgomery",
-        "Shingo Shintani",
-        "Kaoru Yoshihira",
-        "Neco Hashimoto"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "Tokyo",
-      "hub": "APAC",
-      "name": "DeNA Delight Conference with Startups",
-      "url": "https://luma.com/1ee1d3kv",
-      "start": "2026-12-10T03:00:00.000Z",
-      "end": "2026-12-10T09:30:00.000Z",
-      "timezone": "Asia/Tokyo",
-      "venue": "Shibuya, Japan",
-      "place": "31",
-      "cover_url": "https://images.lumacdn.com/uploads/ms/9af9e56d-bf0e-4a6d-8e07-3480ed4ae181.png",
-      "calendar": "DeNA",
-      "hosts": [
-        "DeNA",
-        "小倉菜七",
-        "Hayato Ishii",
-        "渡部美千"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": false
     },
     {
       "city": "Tokyo",
@@ -370,7 +203,10 @@
       "hosts": [
         "桑原輝来",
         "Kaito Fukushima",
-        "たてこ"
+        "たてこ",
+        "Juntaro Matsumoto",
+        "Kinopee",
+        "サカモト"
       ],
       "is_free": true,
       "is_sold_out": false,
@@ -396,6 +232,26 @@
       "is_free": true,
       "is_sold_out": false,
       "require_approval": true
+    },
+    {
+      "city": "Tokyo",
+      "hub": "APAC",
+      "name": "エージェントライフ ― AIとともに「生きる」「暮らす」世界",
+      "url": "https://luma.com/endw0x0v",
+      "start": "2026-12-19T04:00:00.000Z",
+      "end": "2026-12-19T08:00:00.000Z",
+      "timezone": "Asia/Tokyo",
+      "venue": "Shinjuku City, Japan",
+      "place": "2",
+      "cover_url": "https://images.lumacdn.com/uploads/jd/51427c06-0ff9-4577-b624-6fd47097d27a.png",
+      "calendar": "Tokyo Bitcoin Base (T₿B)",
+      "hosts": [
+        "Tokyo Bitcoin Base",
+        "Hiroaki Hamada"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": false
     },
     {
       "city": "Tokyo",
@@ -434,49 +290,6 @@
         "谷原 良"
       ],
       "is_free": true,
-      "is_sold_out": true,
-      "require_approval": true
-    },
-    {
-      "city": "Stockholm",
-      "hub": "Europe",
-      "name": "AI Salon - AI in Defence Tech",
-      "url": "https://luma.com/yiba2wqx",
-      "start": "2026-12-09T16:30:00.000Z",
-      "end": "2026-12-09T20:00:00.000Z",
-      "timezone": "Europe/Stockholm",
-      "venue": "Stockholm, Sweden",
-      "place": "Södermalm",
-      "cover_url": "https://images.lumacdn.com/event-covers/rj/657ba03d-7114-41fe-9707-0c000149a9b9.jpg",
-      "calendar": "Personal",
-      "hosts": [
-        "Ingrid af Sandeberg",
-        "Melina Diamantoglou",
-        "evroc"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "Stockholm",
-      "hub": "Europe",
-      "name": "Founder F̶r̶i̶d̶a̶y̶s̶ Thursday",
-      "url": "https://luma.com/g2mdj18k",
-      "start": "2026-12-10T16:00:00.000Z",
-      "end": "2026-12-10T18:00:00.000Z",
-      "timezone": "Europe/Stockholm",
-      "venue": "Stockholm, Sweden",
-      "place": "Stockholm",
-      "cover_url": "https://images.lumacdn.com/uploads/mh/a979b671-21e0-4b5c-9bc4-9f5f9d42f05c.png",
-      "calendar": "Antler Nordics",
-      "hosts": [
-        "Antler Nordics",
-        "Martin Falck",
-        "Joakim Jörlander",
-        "Matilda Muhr Göransson"
-      ],
-      "is_free": true,
       "is_sold_out": false,
       "require_approval": true
     },
@@ -502,129 +315,6 @@
       "is_free": true,
       "is_sold_out": false,
       "require_approval": true
-    },
-    {
-      "city": "Oslo",
-      "hub": "Europe",
-      "name": "KI i Perm",
-      "url": "https://luma.com/y9mc6uc2",
-      "start": "2026-12-09T09:00:00.000Z",
-      "end": "2026-12-09T11:00:00.000Z",
-      "timezone": "Europe/Oslo",
-      "venue": "Oslo, Norway",
-      "place": "Ullevål Hageby",
-      "cover_url": "https://images.lumacdn.com/uploads/ew/5dd2f26c-352c-41a6-8079-10c0ec54c1be.png",
-      "calendar": "Personal",
-      "hosts": [
-        "Startuplab AS",
-        "Anniken Holst",
-        "Tora Gjengset",
-        "Martine Aarrestad"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "Oslo",
-      "hub": "Europe",
-      "name": "Gründergløgg: Julemingling for SaaS-gründere",
-      "url": "https://luma.com/osw4ft8l",
-      "start": "2026-12-09T16:00:00.000Z",
-      "end": "2026-12-09T20:00:00.000Z",
-      "timezone": "Europe/Oslo",
-      "venue": "Oslo, Norway",
-      "place": "Sentrum",
-      "cover_url": "https://images.lumacdn.com/uploads/z4/e3b47bd1-105c-4c3a-900d-7032874653c4.png",
-      "calendar": "SaaS scaleup community presented by Fenerum",
-      "hosts": [
-        "Elena Ellingsen",
-        "Kristina Schjelderup",
-        "Asbjørn Bugge"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "London",
-      "hub": "Europe",
-      "name": "Building Again: An Event For Second Time Founder's",
-      "url": "https://luma.com/av5llsy4",
-      "start": "2026-12-09T17:30:00.000Z",
-      "end": "2026-12-09T21:30:00.000Z",
-      "timezone": "Europe/London",
-      "venue": "London, United Kingdom",
-      "place": "London",
-      "cover_url": "https://images.lumacdn.com/uploads/4p/ec230482-f812-4302-a01b-6c86df266621.png",
-      "calendar": "Personal",
-      "hosts": [
-        "Jay Radia",
-        "Meelan Radia",
-        "Akhil Vaswani (Blissgrowth)"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "London",
-      "hub": "Europe",
-      "name": "Critical AI Conversation · Who pays for AI",
-      "url": "https://luma.com/7eat2dvi",
-      "start": "2026-12-09T18:00:00.000Z",
-      "end": "2026-12-09T20:30:00.000Z",
-      "timezone": "Europe/London",
-      "venue": "London, United Kingdom",
-      "place": "London",
-      "cover_url": "https://images.lumacdn.com/uploads/h1/4003ada5-d4c9-462b-8a49-fb62ee8b5296.jpg",
-      "calendar": "Personal",
-      "hosts": [
-        "Amelie Romano",
-        "UCL AI Society"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": false
-    },
-    {
-      "city": "London",
-      "hub": "Europe",
-      "name": "Can AI Have Motivations? – Ben Henke (Imperial College London)",
-      "url": "https://luma.com/k02e2v5f",
-      "start": "2026-12-09T18:30:00.000Z",
-      "end": "2026-12-09T22:00:00.000Z",
-      "timezone": "Europe/London",
-      "venue": "London, United Kingdom",
-      "place": "London",
-      "cover_url": "https://images.lumacdn.com/uploads/ps/05d4ea76-f1c7-494d-bbd2-7d32dfb28e99.png",
-      "calendar": "Sentio",
-      "hosts": [
-        "Joe Murray",
-        "Sentio"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "London",
-      "hub": "Europe",
-      "name": "The One Club + Google AI Creative Challenge",
-      "url": "https://luma.com/3y27wsji",
-      "start": "2026-12-10T18:30:00.000Z",
-      "end": "2026-12-10T22:00:00.000Z",
-      "timezone": "Europe/London",
-      "venue": "London, United Kingdom",
-      "place": "London",
-      "cover_url": "https://images.lumacdn.com/uploads/0k/6760e1c9-4d62-415a-8530-3fa0d56c0eb1.jpg",
-      "calendar": "Personal",
-      "hosts": [
-        "FOOD"
-      ],
-      "is_free": true,
-      "is_sold_out": true,
-      "require_approval": false
     },
     {
       "city": "London",
@@ -656,7 +346,7 @@
       "timezone": "Europe/London",
       "venue": "London, United Kingdom",
       "place": "London",
-      "cover_url": "https://images.lumacdn.com/uploads/ni/21d4fef5-ea9a-454e-afd3-ef3319a3fbdc.gif",
+      "cover_url": "https://images.lumacdn.com/uploads/9z/68216d2e-be66-40bf-9365-cf203a577a43.gif",
       "calendar": "Personal",
       "hosts": [
         "Arham Shuaib",
@@ -666,6 +356,25 @@
       "is_free": true,
       "is_sold_out": false,
       "require_approval": true
+    },
+    {
+      "city": "London",
+      "hub": "Europe",
+      "name": "Founders & Frost - eureqa! x Art Pulse",
+      "url": "https://luma.com/hoqll56t",
+      "start": "2026-12-15T19:00:00.000Z",
+      "end": "2026-12-15T21:30:00.000Z",
+      "timezone": "Europe/London",
+      "venue": "London, United Kingdom",
+      "place": "London",
+      "cover_url": "https://images.lumacdn.com/uploads/bt/66d466a8-c6ac-4dcd-b18a-0329810a3d45.png",
+      "calendar": "Personal",
+      "hosts": [
+        "eureqa!"
+      ],
+      "is_free": false,
+      "is_sold_out": false,
+      "require_approval": false
     },
     {
       "city": "London",
@@ -685,7 +394,7 @@
         "AI Security Lab"
       ],
       "is_free": true,
-      "is_sold_out": true,
+      "is_sold_out": false,
       "require_approval": true
     },
     {
@@ -708,81 +417,45 @@
       "require_approval": true
     },
     {
-      "city": "Berlin",
+      "city": "London",
       "hub": "Europe",
-      "name": "Founder sparring with Fabian Heilemann (AENU)",
-      "url": "https://luma.com/5slkzdii",
-      "start": "2026-12-09T09:30:00.000Z",
-      "end": "2026-12-09T10:30:00.000Z",
-      "timezone": "Europe/Berlin",
-      "venue": "Berlin, Germany",
-      "place": "Berlin",
-      "cover_url": "https://images.lumacdn.com/uploads/y8/c26c9b7f-c824-4b27-b185-0bbe80c34572.png",
-      "calendar": "The Delta",
+      "name": "AI-era Design & Marketing: Embacy Meetup in London",
+      "url": "https://luma.com/7p4w1947",
+      "start": "2026-12-17T09:00:00.000Z",
+      "end": "2026-12-17T11:00:00.000Z",
+      "timezone": "Europe/London",
+      "venue": "London, United Kingdom",
+      "place": "London",
+      "cover_url": "https://images.lumacdn.com/uploads/4t/4a9d8526-f9dd-4d35-9433-a7364cc1d166.png",
+      "calendar": "Personal",
       "hosts": [
-        "The Delta"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": false
-    },
-    {
-      "city": "Berlin",
-      "hub": "Europe",
-      "name": "Coffee & Code #10",
-      "url": "https://luma.com/coffee-and-code-10",
-      "start": "2026-12-09T13:00:00.000Z",
-      "end": "2026-12-09T15:30:00.000Z",
-      "timezone": "Europe/Berlin",
-      "venue": "Berlin, Berlin",
-      "place": "Brunnenviertel",
-      "cover_url": "https://images.lumacdn.com/uploads/gw/ccd0d41a-8845-4d87-ba44-92f69ef2a734.gif",
-      "calendar": "Merantix AI Campus",
-      "hosts": [
-        "Merantix AI Campus",
-        "Geoffrey Kasenbacher",
-        "Tebjan Halm"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": false
-    },
-    {
-      "city": "Berlin",
-      "hub": "Europe",
-      "name": "Mobile & AI meet-up",
-      "url": "https://luma.com/qsev3dz9",
-      "start": "2026-12-09T17:00:00.000Z",
-      "end": "2026-12-09T20:00:00.000Z",
-      "timezone": "Europe/Berlin",
-      "venue": "Berlin, Germany",
-      "place": "Berlin",
-      "cover_url": "https://images.lumacdn.com/uploads/ix/f6a8d909-4d5e-44a1-b15e-4361078bcaed.png",
-      "calendar": "Software Mansion events",
-      "hosts": [
-        "Software Mansion"
+        "Vadim Orlov",
+        "Embacy"
       ],
       "is_free": true,
       "is_sold_out": false,
       "require_approval": true
     },
     {
-      "city": "Berlin",
+      "city": "London",
       "hub": "Europe",
-      "name": "Agent Evals: Building Agents That Get Better Over Time",
-      "url": "https://luma.com/i41lunp3",
-      "start": "2026-12-10T08:00:00.000Z",
-      "end": "2026-12-10T09:30:00.000Z",
-      "timezone": "Europe/Berlin",
-      "venue": "Berlin, Germany",
-      "place": "Berliner Innenstadt",
-      "cover_url": "https://images.lumacdn.com/uploads/wg/71a2188d-e127-444f-ba36-cb102f952af4.png",
-      "calendar": "Gradient Descending",
+      "name": "Female Founders Raise 2027",
+      "url": "https://luma.com/4cbb4p8s",
+      "start": "2027-01-07T09:00:00.000Z",
+      "end": "2027-01-07T17:00:00.000Z",
+      "timezone": "Europe/London",
+      "venue": "London, United Kingdom",
+      "place": "London",
+      "cover_url": "https://images.lumacdn.com/uploads/na/9f0ba89a-a009-4c97-a0d4-ec0642d4b8f2.png",
+      "calendar": "Female Founders Rise Events",
       "hosts": [
-        "Anna Andersson",
-        "Annabell Schäfer"
+        "Emmie and Team FFR",
+        "Ozlem Tuskan",
+        "Léa Henry",
+        "Emmie Faust",
+        "Nicola"
       ],
-      "is_free": true,
+      "is_free": false,
       "is_sold_out": false,
       "require_approval": true
     },
@@ -865,7 +538,7 @@
         "Danial Darabi"
       ],
       "is_free": true,
-      "is_sold_out": true,
+      "is_sold_out": false,
       "require_approval": true
     },
     {
@@ -902,173 +575,114 @@
       "calendar": "Sync Night",
       "hosts": [
         "Weronika Rus",
-        "Melina Vanessa Mann"
+        "Melina Vanessa Mann",
+        "Factory Berlin"
       ],
       "is_free": true,
       "is_sold_out": false,
       "require_approval": true
     },
     {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "Jingle Bots: Holiday Ice Skate",
-      "url": "https://luma.com/2zt7dbrr",
-      "start": "2026-12-09T04:30:00.000Z",
-      "end": "2026-12-09T07:30:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "San Francisco, CA",
-      "place": "Union Square",
-      "cover_url": "https://images.lumacdn.com/uploads/v7/5fe20cb5-c337-4e48-ada1-94c46d33fd61.png",
-      "calendar": "Cogent Community Calendar",
+      "city": "Berlin",
+      "hub": "Europe",
+      "name": "Build Night #2: Claude and Hardware",
+      "url": "https://luma.com/unfair_hardware_build_2",
+      "start": "2026-12-16T17:00:00.000Z",
+      "end": "2026-12-16T20:30:00.000Z",
+      "timezone": "Europe/Berlin",
+      "venue": "Berlin, Berlin",
+      "place": "Neukölln",
+      "cover_url": "https://images.lumacdn.com/uploads/wp/99a1b686-086e-4135-8a60-9d7a0c74c0a3.png",
+      "calendar": "The Delta",
       "hosts": [
-        "Cogent Security",
-        "Parallel Web Systems",
-        "TypeSafe AI",
-        "Simile",
-        "Cartesia Events",
-        "Avi"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "SF Cowork + Vibecode with Base44",
-      "url": "https://luma.com/aisnack-jj22",
-      "start": "2026-12-09T20:00:00.000Z",
-      "end": "2026-12-10T01:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "San Francisco, CA",
-      "place": "Financial District",
-      "cover_url": "https://images.lumacdn.com/uploads/38/78843e51-bec0-4c4e-b427-2bd80fb12b37.png",
-      "calendar": "AI Snack Club",
-      "hosts": [
-        "Monica Abrams",
-        "Piper Coronel",
-        "Monica Rodriguez - Base44",
-        "Base44"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": false
-    },
-    {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "Anthropic x Sim Hackathon",
-      "url": "https://luma.com/wkbxlawk",
-      "start": "2026-12-10T00:00:00.000Z",
-      "end": "2026-12-10T05:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "San Francisco, CA",
-      "place": "SoMa",
-      "cover_url": "https://images.lumacdn.com/uploads/r6/77f0218a-dba8-46bd-bb6e-74fc8c7da12a.png",
-      "calendar": "Personal",
-      "hosts": [
-        "Andrew Caslow",
-        "Emir Karabeg"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "San Francisco | Claude for Investors",
-      "url": "https://luma.com/claudeforinvestors",
-      "start": "2026-12-10T01:00:00.000Z",
-      "end": "2026-12-10T05:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "San Francisco, CA",
-      "place": "China Basin",
-      "cover_url": "https://images.lumacdn.com/uploads/v0/908dea66-72a1-4272-af43-6f1f44a1b3b9.png",
-      "calendar": "Claude Community Events",
-      "hosts": [
-        "Ricardo Lira de la Vega",
-        "Santiago Zavala",
-        "Regina Zurutuza",
-        "Dhruv Kanetkar"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "Dinner & Demo Night - Physical AI",
-      "url": "https://luma.com/k17yeg7d",
-      "start": "2026-12-10T02:30:00.000Z",
-      "end": "2026-12-10T04:30:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "San Jose, CA",
-      "place": "North San Jose",
-      "cover_url": "https://images.lumacdn.com/uploads/77/ec765773-0917-428f-b4c7-a9332dae27fc.png",
-      "calendar": "South Bay Robotics",
-      "hosts": [
-        "Asem"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": false
-    },
-    {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "Assistant Benchmark Presents: Agent Wars",
-      "url": "https://luma.com/hz1hopu7",
-      "start": "2026-12-10T03:00:00.000Z",
-      "end": "2026-12-10T06:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "San Francisco, CA",
-      "place": "SoMa",
-      "cover_url": "https://images.lumacdn.com/uploads/qq/ca9a4ec9-516b-4ea9-bf92-b2472e1823ca.png",
-      "calendar": "Merit Systems",
-      "hosts": [
-        "David Pawlan",
-        "Brittney Le Roy"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "dorkbot @ TIAT !!! with talks from Ken Goldberg, Scott Snibbe, and Ahna Girshick",
-      "url": "https://luma.com/dorkbot",
-      "start": "2026-12-10T03:00:00.000Z",
-      "end": "2026-12-10T06:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "San Francisco, CA",
-      "place": "Union Square",
-      "cover_url": "https://images.lumacdn.com/uploads/69/00e21bb6-1906-4857-a826-8789d15c809d.png",
-      "calendar": "tiat (the intersection of art & technology)",
-      "hosts": [
-        "ash",
-        "Karen Marcello"
+        "The Delta",
+        "unfair_hardware"
       ],
       "is_free": false,
       "is_sold_out": false,
       "require_approval": false
     },
     {
+      "city": "Berlin",
+      "hub": "Europe",
+      "name": "Build x Agents [ADVANCED]: Workflow Exchange — Claude, Codex, Gemini, +",
+      "url": "https://luma.com/keackvig",
+      "start": "2026-12-17T17:30:00.000Z",
+      "end": "2026-12-17T20:00:00.000Z",
+      "timezone": "Europe/Berlin",
+      "venue": "Berlin, Germany",
+      "place": "Berliner Innenstadt",
+      "cover_url": "https://images.lumacdn.com/api-uploads/lt/6a469917-72e2-42c7-a5e5-6d7f679c1940.png",
+      "calendar": "Personal",
+      "hosts": [
+        "Build X AI",
+        "Chris"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
       "city": "San Francisco",
       "hub": "Global",
-      "name": "Nordic Capitalism: Lessons for Silicon Valley and Beyond",
-      "url": "https://luma.com/2kl3afj2",
-      "start": "2026-12-10T20:00:00.000Z",
-      "end": "2026-12-10T21:00:00.000Z",
+      "name": "San Francisco | Claude & Coffee at Antler",
+      "url": "https://luma.com/claude-sf-coffee",
+      "start": "2026-12-11T17:00:00.000Z",
+      "end": "2026-12-11T20:00:00.000Z",
       "timezone": "America/Los_Angeles",
-      "venue": "Palo Alto, CA",
-      "place": "Downtown North",
-      "cover_url": "https://images.lumacdn.com/uploads/cz/5ee2d4ae-cb5a-4953-b944-eb607ac0f98f.png",
-      "calendar": "Nordic Innovation House",
+      "venue": "San Francisco, CA",
+      "place": "China Basin",
+      "cover_url": "https://images.lumacdn.com/api-uploads/xy/9c1e5867-8da1-41e6-81ef-592a19832c04.png",
+      "calendar": "Claude Community Events",
       "hosts": [
-        "Irsa Amerian"
+        "Travis Johnson",
+        "Alina Knobloch"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
+      "name": "The Great Business Bake Off: an AI Agent Hackathon",
+      "url": "https://luma.com/bakeoff",
+      "start": "2026-12-11T21:00:00.000Z",
+      "end": "2026-12-12T04:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "San Francisco, CA",
+      "place": "SoMa",
+      "cover_url": "https://images.lumacdn.com/uploads/is/2a74d936-fd65-4e9d-82f7-da405eb373f1.png",
+      "calendar": "Theory Ventures",
+      "hosts": [
+        "MotherDuck",
+        "LanceDB",
+        "Sail Research",
+        "Bryan Bischof",
+        "Tomasz Tunguz",
+        "Hamel Husain",
+        "Shreya Shankar",
+        "Mischa Lamoureux"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
+      "name": "Berkeley Master of Design 2026 Graduate Exhibition",
+      "url": "https://luma.com/jcpuc3tp",
+      "start": "2026-12-12T00:00:00.000Z",
+      "end": "2026-12-12T03:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Berkeley, California",
+      "place": "Berkeley",
+      "cover_url": "https://images.lumacdn.com/uploads/hm/130a1c4b-b622-4229-be4e-eb6b0d5be0c0.png",
+      "calendar": "Berkeley Master of Design (MDes)",
+      "hosts": [
+        "Berkeley MDes",
+        "Jacobs Institute for Design Innovation"
       ],
       "is_free": true,
       "is_sold_out": false,
@@ -1077,60 +691,17 @@
     {
       "city": "San Francisco",
       "hub": "Global",
-      "name": "Agentic AI x RL: Research Talk and Demo Night",
-      "url": "https://luma.com/openst-rt3s",
-      "start": "2026-12-11T00:30:00.000Z",
-      "end": "2026-12-11T04:30:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "Stanford, CA",
-      "place": "Stanford",
-      "cover_url": "https://images.lumacdn.com/uploads/wf/883687a2-72d6-4b43-ba07-9899bde566d9.png",
-      "calendar": "OpenStages",
-      "hosts": [
-        "OpenStages Team"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "THE SF DATABASE MEETUP: December",
-      "url": "https://luma.com/planet-dhx0",
-      "start": "2026-12-11T01:30:00.000Z",
-      "end": "2026-12-11T05:00:00.000Z",
+      "name": "Agent Factories: Alpha, Moats & the Next Wave of AI (Drinks & Debate)",
+      "url": "https://luma.com/tw49f5tt",
+      "start": "2026-12-12T01:00:00.000Z",
+      "end": "2026-12-12T04:30:00.000Z",
       "timezone": "America/Los_Angeles",
       "venue": "San Francisco, CA",
-      "place": "Yerba Buena",
-      "cover_url": "https://images.lumacdn.com/uploads/pg/498753d6-46ac-4212-8a6d-82b0e6a3501a.png",
-      "calendar": "PlanetScale",
-      "hosts": [
-        "PlanetScale",
-        "Christian Glassiognon"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "Physical AI Meet-up: Deployed",
-      "url": "https://luma.com/zkdhrj8m",
-      "start": "2026-12-11T02:00:00.000Z",
-      "end": "2026-12-11T07:00:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "Oakland, CA",
-      "place": "Santa Fe",
-      "cover_url": "https://images.lumacdn.com/uploads/am/dd29a086-08b0-43ad-949f-9509f1402d5c.png",
+      "place": "South Beach",
+      "cover_url": "https://images.lumacdn.com/uploads/cw/4f6d8ef6-89bb-4ba9-beb4-4826f634120f.png",
       "calendar": "Personal",
       "hosts": [
-        "Lukas Ziegler",
-        "moritz heim",
-        "Will Zimmerman",
-        "Evan Wineland",
-        "Pablo Vela"
+        "Anurag Verma"
       ],
       "is_free": true,
       "is_sold_out": false,
@@ -1139,25 +710,169 @@
     {
       "city": "San Francisco",
       "hub": "Global",
-      "name": "Two Talks at Bay Area Swift — Swift Automation & AI for the App Store in Bitrig",
-      "url": "https://luma.com/xga430jj",
-      "start": "2026-12-11T03:00:00.000Z",
-      "end": "2026-12-11T05:00:00.000Z",
+      "name": "Sleigh the Backlog: Vercel x Factory x Orion Hackathon",
+      "url": "https://luma.com/sleigh",
+      "start": "2026-12-13T18:00:00.000Z",
+      "end": "2026-12-14T04:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "San Francisco, CA",
+      "place": "China Basin",
+      "cover_url": "https://images.lumacdn.com/uploads/1o/d0fcefde-5b5a-4a27-85d4-cba637735246.png",
+      "calendar": "Vercel Events",
+      "hosts": [
+        "Vercel Events",
+        "Factory Events"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
+      "name": "Robots In The Loop",
+      "url": "https://luma.com/3rdx4xpx",
+      "start": "2026-12-15T00:30:00.000Z",
+      "end": "2026-12-15T03:30:00.000Z",
       "timezone": "America/Los_Angeles",
       "venue": "San Francisco, CA",
       "place": "Financial District",
-      "cover_url": "https://images.lumacdn.com/uploads/yw/16658349-c43a-4a41-a88a-6836befe3ce7.png",
-      "calendar": "SF Swift Language User Group (SLUG) x CocoaHeads",
+      "cover_url": "https://images.lumacdn.com/uploads/9n/5781e95b-1462-43f3-aaf5-9a17b54c0334.png",
+      "calendar": "Personal",
       "hosts": [
-        "sfswift",
-        "Austin Conlon",
-        "Sentry",
-        "Michael Critz",
-        "Óscar Morales Vivó"
+        "Shreepath Jain",
+        "Thane Hunt",
+        "Emerson Standish"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
+      "name": "THE SF SOFTWARE FACTORY MEETUP: DECEMBER 2026",
+      "url": "https://luma.com/iqahb2ev",
+      "start": "2026-12-16T01:30:00.000Z",
+      "end": "2026-12-16T05:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "San Francisco, CA",
+      "place": "Union Square",
+      "cover_url": "https://images.lumacdn.com/uploads/qz/21efbf82-d590-4f4b-a4be-2a3403321f55.png",
+      "calendar": "Sazabi",
+      "hosts": [
+        "Sherwood Callaway"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
+      "name": "Products Done. Where's Revenue? (GTM 101 Workshop for Founders)",
+      "url": "https://luma.com/a6132z5n",
+      "start": "2026-12-17T01:00:00.000Z",
+      "end": "2026-12-17T04:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "San Francisco, CA",
+      "place": "Financial District",
+      "cover_url": "https://images.lumacdn.com/gallery-images/99/d28238b7-6c9e-4012-91ef-3d216f578203.png",
+      "calendar": "Personal",
+      "hosts": [
+        "Raj Badarinath",
+        "Sarina",
+        "Vidya Narayanan",
+        "Meridian by Pilot"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
+      "name": "AI + DevTool Buyer Pitch Teardown @ Auth0",
+      "url": "https://luma.com/h41nzd81",
+      "start": "2026-12-18T01:00:00.000Z",
+      "end": "2026-12-18T04:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "San Francisco, CA",
+      "place": "SoMa",
+      "cover_url": "https://images.lumacdn.com/uploads/tb/724cdb76-32cf-4f51-9e45-f405ce0be40e.png",
+      "calendar": "Auth0 Events - San Francisco",
+      "hosts": [
+        "Shreya",
+        "Adam ODonnell",
+        "Graham Hunter",
+        "Brenna Showalter",
+        "Render Events",
+        "Xaviera Ho",
+        "Xaviera Ho",
+        "Adam O'Donnell"
       ],
       "is_free": true,
       "is_sold_out": false,
       "require_approval": false
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
+      "name": "Together at the Movies - Avengers: Doomsday",
+      "url": "https://luma.com/together-7qta",
+      "start": "2026-12-18T01:15:00.000Z",
+      "end": "2026-12-18T05:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "San Francisco, CA",
+      "place": "Mission District",
+      "cover_url": "https://images.lumacdn.com/uploads/52/36675a1e-a663-4e9c-ac2e-f8ad7abc7b8f.png",
+      "calendar": "Together AI Calendar",
+      "hosts": [
+        "Together AI"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
+      "name": "SGLang × Snowflake Meetup",
+      "url": "https://luma.com/lt8l5qot",
+      "start": "2026-12-18T21:00:00.000Z",
+      "end": "2026-12-19T00:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Menlo Park, CA",
+      "place": "Menlo Park",
+      "cover_url": "https://images.lumacdn.com/uploads/wa/23409ad6-8f6c-4349-8a64-aa7ea8576dff.jpg",
+      "calendar": "Personal",
+      "hosts": [
+        "Boxin Jiang",
+        "Silicon Valley AI Hub",
+        "LMSYS Org"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
+      "name": "Harpreet Arora (Head of AI Infrastructure, Vercel) on open weight models in the enterprise",
+      "url": "https://luma.com/baseten-97ef",
+      "start": "2027-01-20T02:00:00.000Z",
+      "end": "2027-01-20T04:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "San Francisco, CA",
+      "place": "Northern Waterfront",
+      "cover_url": "https://images.lumacdn.com/uploads/95/b84c9738-e7b0-4ce2-b81c-2c44734d232f.png",
+      "calendar": "Baseten Events",
+      "hosts": [
+        "Baseten"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
     }
   ]
 }
