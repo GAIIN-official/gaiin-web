@@ -1,26 +1,6 @@
 {
-  "fetched_at": "2026-12-25T01:39:12.008Z",
+  "fetched_at": "2026-12-28T01:32:15.373Z",
   "events": [
-    {
-      "city": "Singapore",
-      "hub": "APAC",
-      "name": "OPC SG × Knock：BUILD → BOOM AI 增长实战局 Vol.03",
-      "url": "https://luma.com/k7gcamz3",
-      "start": "2026-12-26T07:00:00.000Z",
-      "end": "2026-12-26T09:00:00.000Z",
-      "timezone": "Asia/Singapore",
-      "venue": "Singapore",
-      "place": "Outram",
-      "cover_url": "https://images.lumacdn.com/uploads/nq/cb2155c4-c128-4193-a7a0-fb2e7e975ad6.png",
-      "calendar": "Personal",
-      "hosts": [
-        "JessieSun",
-        "KeqingMa"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
     {
       "city": "Singapore",
       "hub": "APAC",
@@ -94,6 +74,25 @@
       "calendar": "Lorong AI",
       "hosts": [
         "Lorong AI"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "Singapore",
+      "hub": "APAC",
+      "name": "Deep Tech, Unfiltered: Women Building What's Next",
+      "url": "https://luma.com/6czh89s3",
+      "start": "2027-01-19T10:00:00.000Z",
+      "end": "2027-01-19T13:30:00.000Z",
+      "timezone": "Asia/Singapore",
+      "venue": "Singapore",
+      "place": "Singapore River",
+      "cover_url": "https://images.lumacdn.com/uploads/gm/bc1d17fc-cb0c-4e21-8d16-526571e8c564.jpg",
+      "calendar": "Personal",
+      "hosts": [
+        "Saskia Munks"
       ],
       "is_free": true,
       "is_sold_out": false,
@@ -213,46 +212,6 @@
     {
       "city": "Tokyo",
       "hub": "APAC",
-      "name": "Founders Running Club :: Tokyo | Run & Network: Startup, Tech & AI",
-      "url": "https://luma.com/founders-atc0",
-      "start": "2026-12-26T00:00:00.000Z",
-      "end": "2026-12-26T02:00:00.000Z",
-      "timezone": "Asia/Tokyo",
-      "venue": "Shibuya, Japan",
-      "place": "32",
-      "cover_url": "https://images.lumacdn.com/uploads/xg/9561d854-1bcd-402d-9b37-32d126587474.png",
-      "calendar": "Founders Running Club",
-      "hosts": [
-        "Kaito Suzuki",
-        "Michel Valenzuela",
-        "Founders Running Club"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": false
-    },
-    {
-      "city": "Tokyo",
-      "hub": "APAC",
-      "name": "エンガワ AI x XR #5 @本八幡 Supported by Tripo AI",
-      "url": "https://luma.com/uqvybks3",
-      "start": "2026-12-26T05:00:00.000Z",
-      "end": "2026-12-26T08:00:00.000Z",
-      "timezone": "Asia/Tokyo",
-      "venue": "Ichikawa, Japan",
-      "place": "7",
-      "cover_url": "https://images.lumacdn.com/uploads/kr/41db5622-eb62-4792-bbf6-0e2fcf4867bf.png",
-      "calendar": "エンガワ AI x XR",
-      "hosts": [
-        "Hara Kazuhiro"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "Tokyo",
-      "hub": "APAC",
       "name": "冬は強気につくってかせご：AIと始めるビットコインアプリ開発超入門講座",
       "url": "https://luma.com/ykn26ta6",
       "start": "2026-12-29T04:00:00.000Z",
@@ -270,6 +229,27 @@
       "is_free": true,
       "is_sold_out": false,
       "require_approval": false
+    },
+    {
+      "city": "Tokyo",
+      "hub": "APAC",
+      "name": "地元のLLM 新春LT会＆懇親会 2027｜モデル開発・改造編",
+      "url": "https://luma.com/xlck7yl0",
+      "start": "2027-01-10T05:00:00.000Z",
+      "end": "2027-01-10T11:00:00.000Z",
+      "timezone": "Asia/Tokyo",
+      "venue": "Minato City, Japan",
+      "place": "10",
+      "cover_url": "https://images.lumacdn.com/uploads/o4/a92c13d4-b0b1-4755-8a41-d27ed1c8b550.png",
+      "calendar": "Personal",
+      "hosts": [
+        "eightman",
+        "Fumiya Kume",
+        "Asahi"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
     },
     {
       "city": "Tokyo",
@@ -532,6 +512,25 @@
       "require_approval": false
     },
     {
+      "city": "Copenhagen",
+      "hub": "Europe",
+      "name": "Founders // Investors gathering",
+      "url": "https://luma.com/bypve3ot",
+      "start": "2027-01-26T16:00:00.000Z",
+      "end": "2027-01-26T19:00:00.000Z",
+      "timezone": "Europe/Copenhagen",
+      "venue": "København, Denmark",
+      "place": "Indre By",
+      "cover_url": "https://images.lumacdn.com/uploads/lz/fa5bed00-ea18-4675-a731-e5d68d6f3e4c.png",
+      "calendar": "Even Founders",
+      "hosts": [
+        "Even Founders"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
       "city": "Oslo",
       "hub": "Europe",
       "name": "Notion X Lovable Buildathon (Oslomet)",
@@ -547,6 +546,25 @@
         "Ayanle yusuf"
       ],
       "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "Oslo",
+      "hub": "Europe",
+      "name": "FinCrime: AI i kampen mot økonomisk kriminalitet og forberedelse til AMLR",
+      "url": "https://luma.com/eagvgw1s",
+      "start": "2027-01-20T07:00:00.000Z",
+      "end": "2027-01-20T10:30:00.000Z",
+      "timezone": "Europe/Oslo",
+      "venue": "Oslo, Norway",
+      "place": "Barcode Project",
+      "cover_url": "https://images.lumacdn.com/uploads/zd/75a19279-3bb4-4d06-90a5-35c76f6a188d.png",
+      "calendar": "Personal",
+      "hosts": [
+        "Finance Innovation"
+      ],
+      "is_free": false,
       "is_sold_out": false,
       "require_approval": true
     },
@@ -606,6 +624,26 @@
       "calendar": "Rare Founders Calendar",
       "hosts": [
         "Vasily Alekseenko"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "London",
+      "hub": "Europe",
+      "name": "⚡ Founders Meetup - January: Building your company brain, with Sapio Health",
+      "url": "https://luma.com/rc283sob",
+      "start": "2027-01-13T16:30:00.000Z",
+      "end": "2027-01-13T18:00:00.000Z",
+      "timezone": "Europe/London",
+      "venue": "London, England",
+      "place": "Coal Drops Yard",
+      "cover_url": "https://images.lumacdn.com/uploads/v7/c62ba69c-b363-4d77-a9b9-ae109646f66b.png",
+      "calendar": "Ignite London - Community",
+      "hosts": [
+        "Ofer Shayo",
+        "Daniel Jones"
       ],
       "is_free": true,
       "is_sold_out": false,
@@ -773,27 +811,6 @@
       "require_approval": false
     },
     {
-      "city": "London",
-      "hub": "Europe",
-      "name": "Humans Behind The Models with OpenAI",
-      "url": "https://luma.com/x37cbol4",
-      "start": "2027-01-21T18:30:00.000Z",
-      "end": "2027-01-21T22:30:00.000Z",
-      "timezone": "Europe/London",
-      "venue": "London, United Kingdom",
-      "place": "London",
-      "cover_url": "https://images.lumacdn.com/uploads/dk/f795257a-50fa-4828-b680-b0321e7131dc.png",
-      "calendar": "ELI - Enterprise Layer Intelligence",
-      "hosts": [
-        "Ghita El Haitmy",
-        "Cordelia Sheridan",
-        "Imogen Sackey"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
       "city": "Berlin",
       "hub": "Europe",
       "name": "Piano Sound Healing & The Science of Sound – An Immersive Evening with Dr. Marcin Bela",
@@ -854,24 +871,44 @@
       "require_approval": false
     },
     {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "Founders Running Club: SF",
-      "url": "https://luma.com/founders-lnkl",
-      "start": "2026-12-26T17:30:00.000Z",
-      "end": "2026-12-26T19:30:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "San Francisco, CA",
-      "place": "Main Post",
-      "cover_url": "https://images.lumacdn.com/uploads/fj/8db370a2-d933-40d3-8aa0-74cbbff64668.jpg",
-      "calendar": "Founders Running Club",
+      "city": "Berlin",
+      "hub": "Europe",
+      "name": "BLISS AI Speaker Series: Agentic Web: Opportunities and Challenges - Nenad Tomasev",
+      "url": "https://luma.com/smyd2k1z",
+      "start": "2027-01-26T18:00:00.000Z",
+      "end": "2027-01-26T20:00:00.000Z",
+      "timezone": "Europe/Berlin",
+      "venue": "Berlin, Germany",
+      "place": "Bezirk Charlottenburg-Wilmersdorf",
+      "cover_url": "https://images.lumacdn.com/uploads/ai/3a162fe1-f5c1-4913-af7e-c67ee7c253a2.png",
+      "calendar": "Personal",
       "hosts": [
-        "Anna Verlen",
-        "Founders Running Club"
+        "BLISS Berlin",
+        "Modal"
       ],
       "is_free": true,
       "is_sold_out": false,
       "require_approval": false
+    },
+    {
+      "city": "Berlin",
+      "hub": "Europe",
+      "name": "Let's take it offline: product & engineering night at Superhuman",
+      "url": "https://luma.com/lets-take-it-offline-product-teams",
+      "start": "2027-01-27T17:30:00.000Z",
+      "end": "2027-01-27T20:00:00.000Z",
+      "timezone": "Europe/Berlin",
+      "venue": "Berlin, Germany",
+      "place": "Tiergartenviertel",
+      "cover_url": "https://images.lumacdn.com/uploads/u3/0a2af666-8020-4087-a077-d9d6d9418f4a.png",
+      "calendar": "Handpicked Events",
+      "hosts": [
+        "Igor Ranc",
+        "Zim"
+      ],
+      "is_free": false,
+      "is_sold_out": false,
+      "require_approval": true
     },
     {
       "city": "San Francisco",
@@ -904,7 +941,7 @@
       "timezone": "America/Los_Angeles",
       "venue": "San Francisco, CA",
       "place": "Financial District",
-      "cover_url": "https://images.lumacdn.com/uploads/pp/8dbb784b-503b-4a2e-afc8-928065cd2a1a.png",
+      "cover_url": "https://images.lumacdn.com/uploads/bh/fe1f14ae-f1f6-48b4-bd80-bf476b37392a.png",
       "calendar": "Emergent",
       "hosts": [
         "Emergent Team",
@@ -1004,6 +1041,25 @@
     {
       "city": "San Francisco",
       "hub": "Global",
+      "name": "Multiplayer AI for Healthcare | JPM 2027",
+      "url": "https://luma.com/promptql-multiplayer-healthcare",
+      "start": "2027-01-13T01:30:00.000Z",
+      "end": "2027-01-13T04:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "San Francisco, CA",
+      "place": "SoMa",
+      "cover_url": "https://images.lumacdn.com/api-uploads/he/300d905c-3f3d-435c-b697-d64c40f9b233.png",
+      "calendar": "PromptQL Events",
+      "hosts": [
+        "Laura Cruickshanks"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
       "name": "Compound x Benchling - Data Factories Today and Tomorrow",
       "url": "https://luma.com/6izmo2nt",
       "start": "2027-01-13T22:00:00.000Z",
@@ -1057,7 +1113,7 @@
       "venue": "San Francisco, CA",
       "place": "Financial District",
       "cover_url": "https://images.lumacdn.com/uploads/cx/4a15bb36-4f0f-4574-bb95-86ffafe46cb8.jpg",
-      "calendar": "VisibleBuilders",
+      "calendar": "Visible Builders",
       "hosts": [
         "VisibleBuilders",
         "Arjun Rai",
