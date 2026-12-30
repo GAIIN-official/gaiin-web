@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T01:32:15.373Z",
+  "fetched_at": "2026-12-30T02:06:24.622Z",
   "events": [
     {
       "city": "Singapore",
@@ -212,27 +212,6 @@
     {
       "city": "Tokyo",
       "hub": "APAC",
-      "name": "冬は強気につくってかせご：AIと始めるビットコインアプリ開発超入門講座",
-      "url": "https://luma.com/ykn26ta6",
-      "start": "2026-12-29T04:00:00.000Z",
-      "end": "2026-12-29T07:00:00.000Z",
-      "timezone": "Asia/Tokyo",
-      "venue": "Shinjuku City, Japan",
-      "place": "2",
-      "cover_url": "https://images.lumacdn.com/uploads/0s/ec919b5c-f321-4f7f-a2f1-28753556cb90.webp",
-      "calendar": "Tokyo Bitcoin Base (T₿B)",
-      "hosts": [
-        "wokashi",
-        "Tokyo Bitcoin Base",
-        "ichinaka"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": false
-    },
-    {
-      "city": "Tokyo",
-      "hub": "APAC",
       "name": "地元のLLM 新春LT会＆懇親会 2027｜モデル開発・改造編",
       "url": "https://luma.com/xlck7yl0",
       "start": "2027-01-10T05:00:00.000Z",
@@ -329,6 +308,27 @@
       "is_free": true,
       "is_sold_out": false,
       "require_approval": false
+    },
+    {
+      "city": "Tokyo",
+      "hub": "APAC",
+      "name": "Lekondo: Fashion x Tech Mixer",
+      "url": "https://luma.com/vbhubflq",
+      "start": "2027-01-14T09:00:00.000Z",
+      "end": "2027-01-14T12:00:00.000Z",
+      "timezone": "Asia/Tokyo",
+      "venue": "Shinjuku City, Japan",
+      "place": "10",
+      "cover_url": "https://images.lumacdn.com/uploads/j4/7a549faa-593b-4e8c-a435-c36d9a695e83.png",
+      "calendar": "Lekondo Events",
+      "hosts": [
+        "Yeng Tan",
+        "Faris Waiteasa",
+        "Nina"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
     },
     {
       "city": "Tokyo",
@@ -450,6 +450,25 @@
       "is_free": true,
       "is_sold_out": false,
       "require_approval": true
+    },
+    {
+      "city": "Stockholm",
+      "hub": "Europe",
+      "name": "Alla investerar i AI. Men vem investerar i människan?",
+      "url": "https://luma.com/5vzhc345",
+      "start": "2027-01-29T07:00:00.000Z",
+      "end": "2027-01-29T09:00:00.000Z",
+      "timezone": "Europe/Stockholm",
+      "venue": "Stockholm, Sweden",
+      "place": "Stockholm",
+      "cover_url": "https://images.lumacdn.com/uploads/sj/441f0924-8779-49f1-9176-ec73f63c572d.png",
+      "calendar": "Personal",
+      "hosts": [
+        "HI Assessments"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": false
     },
     {
       "city": "Copenhagen",
@@ -913,6 +932,25 @@
     {
       "city": "San Francisco",
       "hub": "Global",
+      "name": "Breaking Models 🚨 How Hackers Steal an AI's System Prompt",
+      "url": "https://luma.com/wjptvz5v",
+      "start": "2027-01-02T22:30:00.000Z",
+      "end": "2027-01-03T00:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "Santa Clara, CA",
+      "place": "Santa Clara",
+      "cover_url": "https://images.lumacdn.com/api-uploads/nv/9cb8673a-4e49-4224-b57c-6df7c18074ed.png",
+      "calendar": "Breaking Models 🚨 AI Security",
+      "hosts": [
+        "Arshi Chadha"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": false
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
       "name": "Retro Gaming with Voice AI: Build your own interactive fiction game",
       "url": "https://luma.com/r2wpqpe0",
       "start": "2027-01-07T02:00:00.000Z",
@@ -1138,26 +1176,6 @@
       "calendar": "Pebblebed Events",
       "hosts": [
         "Nicole Levin"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "3rd Annual AI Infra Innovation Night - Reinforcement Learning",
-      "url": "https://luma.com/openst-an10",
-      "start": "2027-01-15T00:30:00.000Z",
-      "end": "2027-01-15T04:30:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "Palo Alto, CA",
-      "place": "Palo Alto",
-      "cover_url": "https://images.lumacdn.com/uploads/93/a6d5ec56-eb6a-4e22-be65-daec3ae12894.png",
-      "calendar": "OpenStages",
-      "hosts": [
-        "Brett Liu",
-        "OpenStages Team"
       ],
       "is_free": true,
       "is_sold_out": false,
