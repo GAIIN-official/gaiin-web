@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T02:06:24.622Z",
+  "fetched_at": "2027-01-01T02:01:40.652Z",
   "events": [
     {
       "city": "Singapore",
@@ -224,7 +224,8 @@
       "hosts": [
         "eightman",
         "Fumiya Kume",
-        "Asahi"
+        "Asahi",
+        "GrEarl"
       ],
       "is_free": true,
       "is_sold_out": false,
@@ -550,19 +551,22 @@
       "require_approval": true
     },
     {
-      "city": "Oslo",
+      "city": "Copenhagen",
       "hub": "Europe",
-      "name": "Notion X Lovable Buildathon (Oslomet)",
-      "url": "https://luma.com/rkuvats6",
-      "start": "2027-01-13T13:00:00.000Z",
-      "end": "2027-01-13T17:30:00.000Z",
-      "timezone": "Europe/Oslo",
-      "venue": "Oslo, Norway",
-      "place": "Sentrum",
-      "cover_url": "https://images.lumacdn.com/uploads/bu/bfb3af32-55fc-40d4-a522-d3e447dc7652.jpg",
-      "calendar": "Personal",
+      "name": "Getting AI Right in Fintechs - Breakfast",
+      "url": "https://luma.com/GettingAIRightInFintechs",
+      "start": "2027-01-28T08:00:00.000Z",
+      "end": "2027-01-28T10:30:00.000Z",
+      "timezone": "Europe/Copenhagen",
+      "venue": "København, Denmark",
+      "place": "Christianshavn",
+      "cover_url": "https://images.lumacdn.com/uploads/9l/1a47c3ec-0779-4b94-8c35-acf9e5f11acf.png",
+      "calendar": "Copenhagen Fintech & Nordic Fintech Week",
       "hosts": [
-        "Ayanle yusuf"
+        "Copenhagen Fintech",
+        "Cole Bittel",
+        "Oscar Thorsted Svendsen",
+        "Bianca Negrea"
       ],
       "is_free": true,
       "is_sold_out": false,
@@ -760,7 +764,7 @@
       "timezone": "Europe/London",
       "venue": "London, United Kingdom",
       "place": "London",
-      "cover_url": "https://images.lumacdn.com/uploads/5d/a4f82aa1-9416-48a4-980c-423787061ef8.png",
+      "cover_url": "https://images.lumacdn.com/uploads/i0/238fac98-540e-43b6-9134-83aef19d4914.png",
       "calendar": "Artificially Intelligent",
       "hosts": [
         "Jack Henchy",
@@ -824,6 +828,30 @@
       "calendar": "IDEALondon",
       "hosts": [
         "IDEALondon"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": false
+    },
+    {
+      "city": "Berlin",
+      "hub": "Europe",
+      "name": "Founders Running Club :: Berlin 🏃‍♀️🏃‍♂️",
+      "url": "https://luma.com/founders-6wvr",
+      "start": "2027-01-02T08:45:00.000Z",
+      "end": "2027-01-02T12:00:00.000Z",
+      "timezone": "Europe/Berlin",
+      "venue": "Berlin, Germany",
+      "place": "Mitte",
+      "cover_url": "https://images.lumacdn.com/event-covers/p4/a0e112d3-cc6e-4390-8244-b9134d6bfd40.jpg",
+      "calendar": "Founders Running Club",
+      "hosts": [
+        "Gibran P",
+        "Marko Jamedzija",
+        "Darinka Burovska Nova",
+        "Joe kearney",
+        "Alena Shenberg",
+        "Founders Running Club"
       ],
       "is_free": true,
       "is_sold_out": false,
@@ -930,6 +958,25 @@
       "require_approval": true
     },
     {
+      "city": "Berlin",
+      "hub": "Europe",
+      "name": "Coding Club: Make Music with Strudel",
+      "url": "https://luma.com/kq14zm85",
+      "start": "2027-01-30T13:00:00.000Z",
+      "end": "2027-01-30T16:00:00.000Z",
+      "timezone": "Europe/Berlin",
+      "venue": "Berlin, Germany",
+      "place": "Berlin",
+      "cover_url": "https://images.lumacdn.com/uploads/7w/08036020-437f-44ae-9897-ced9adb6f70f.png",
+      "calendar": "Personal",
+      "hosts": [
+        "Epitech Berlin"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": false
+    },
+    {
       "city": "San Francisco",
       "hub": "Global",
       "name": "Breaking Models 🚨 How Hackers Steal an AI's System Prompt",
@@ -984,7 +1031,9 @@
       "hosts": [
         "Emergent Team",
         "VisibleBuilders",
-        "Women in AI Team"
+        "Women in AI Team",
+        "Kyle Morrison",
+        "Tina Park"
       ],
       "is_free": true,
       "is_sold_out": false,
@@ -1079,6 +1128,26 @@
     {
       "city": "San Francisco",
       "hub": "Global",
+      "name": "YC for Rare at JPM: Founder Showcase with Boom Capital and Global Genes",
+      "url": "https://luma.com/gl8391ww",
+      "start": "2027-01-12T18:00:00.000Z",
+      "end": "2027-01-12T19:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "San Francisco, CA",
+      "place": "Yerba Buena",
+      "cover_url": "https://images.lumacdn.com/uploads/6k/982b2225-5429-4871-bad1-1705593d92e5.png",
+      "calendar": "Boom House by Boom Capital",
+      "hosts": [
+        "Boom Capital",
+        "Charlene Son Rigby"
+      ],
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true
+    },
+    {
+      "city": "San Francisco",
+      "hub": "Global",
       "name": "Multiplayer AI for Healthcare | JPM 2027",
       "url": "https://luma.com/promptql-multiplayer-healthcare",
       "start": "2027-01-13T01:30:00.000Z",
@@ -1157,25 +1226,6 @@
         "Arjun Rai",
         "Tina Park",
         "Emergent Team"
-      ],
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true
-    },
-    {
-      "city": "San Francisco",
-      "hub": "Global",
-      "name": "ML Suds & Science: Who’s Running the Lab?",
-      "url": "https://luma.com/pebblebed-f5zb",
-      "start": "2027-01-14T03:00:00.000Z",
-      "end": "2027-01-14T05:30:00.000Z",
-      "timezone": "America/Los_Angeles",
-      "venue": "San Francisco, CA",
-      "place": "Mission District",
-      "cover_url": "https://images.lumacdn.com/uploads/dr/bc257aae-03c9-4be8-b684-2c46922d7bc7.png",
-      "calendar": "Pebblebed Events",
-      "hosts": [
-        "Nicole Levin"
       ],
       "is_free": true,
       "is_sold_out": false,
